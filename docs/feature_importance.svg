@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="352" font-family="monospace" font-size="13">
+<rect width="720" height="352" fill="#ffffff"/>
+<text x="10" y="22" font-size="15" font-weight="bold">Random forest feature importances (top 12)</text>
+<text x="10" y="50">num_dots_host</text>
+<rect x="220" y="36" width="410.0" height="16" fill="#2563eb"/>
+<text x="636.0" y="50">0.1395</text>
+<text x="10" y="76">host_length</text>
+<rect x="220" y="62" width="394.1" height="16" fill="#2563eb"/>
+<text x="620.1" y="76">0.1341</text>
+<text x="10" y="102">entropy_host</text>
+<rect x="220" y="88" width="368.6" height="16" fill="#2563eb"/>
+<text x="594.6" y="102">0.1254</text>
+<text x="10" y="128">tld_length</text>
+<rect x="220" y="114" width="302.4" height="16" fill="#2563eb"/>
+<text x="528.4" y="128">0.1029</text>
+<text x="10" y="154">host_digits</text>
+<rect x="220" y="140" width="298.9" height="16" fill="#2563eb"/>
+<text x="524.9" y="154">0.1017</text>
+<text x="10" y="180">suspicious_tld</text>
+<rect x="220" y="166" width="283.3" height="16" fill="#2563eb"/>
+<text x="509.3" y="180">0.0964</text>
+<text x="10" y="206">host_digit_ratio</text>
+<rect x="220" y="192" width="280.4" height="16" fill="#2563eb"/>
+<text x="506.4" y="206">0.0954</text>
+<text x="10" y="232">num_subdomains</text>
+<rect x="220" y="218" width="277.4" height="16" fill="#2563eb"/>
+<text x="503.4" y="232">0.0944</text>
+<text x="10" y="258">vowel_ratio_host</text>
+<rect x="220" y="244" width="176.3" height="16" fill="#2563eb"/>
+<text x="402.3" y="258">0.0600</text>
+<text x="10" y="284">num_hyphens_host</text>
+<rect x="220" y="270" width="117.6" height="16" fill="#2563eb"/>
+<text x="343.6" y="284">0.0400</text>
+<text x="10" y="310">keyword_in_host</text>
+<rect x="220" y="296" width="21.2" height="16" fill="#2563eb"/>
+<text x="247.2" y="310">0.0072</text>
+<text x="10" y="336">brand_in_host</text>
+<rect x="220" y="322" width="5.9" height="16" fill="#2563eb"/>
+<text x="231.9" y="336">0.0020</text>
+</svg>

@@ -1,0 +1,10 @@
+# One URL per line. Try:  python -m sayyad check <url>
+# Legitimate-looking
+https://www.wikipedia.org/wiki/Phishing
+https://www.paypal.com/signin
+https://github.com/login
+# Phishing-looking (fictional hosts, documentation IP ranges)
+http://203.0.113.45/login/verify-account
+https://paypal.secure-login-verify.example.xyz/signin/confirm
+https://www.microsoft.com@account-update.example.top/login
+http://secure-login.verify.example-phish.click/update/password?session=9f2
